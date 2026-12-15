@@ -1,26 +1,26 @@
 {
-  "score": 46.0,
+  "score": 44.7,
   "label_ro": "Neutru",
   "label_en": "Neutral",
-  "updated": "2026-12-12T08:01:38Z",
-  "updated_ro": "12 Dec 2026",
+  "updated": "2026-12-15T04:17:42Z",
+  "updated_ro": "15 Dec 2026",
   "method": "3 indicators",
   "indicators": {
     "momentum": {
-      "score": 54.0,
+      "score": 52.1,
       "label": "Neutru",
       "weight": "40%",
       "description": "BET price vs 125-day SMA",
-      "price": 128.53,
-      "sma_125": 125.51,
-      "pct_vs_sma": 2.41
+      "price": 127.7,
+      "sma_125": 126.1,
+      "pct_vs_sma": 1.27
     },
     "volatility": {
-      "score": 81.2,
-      "label": "Lacomie extrema",
+      "score": 79.6,
+      "label": "Lacomie",
       "weight": "30%",
       "description": "Annualized 20-day volatility",
-      "annualized_vol_pct": 11.58
+      "annualized_vol_pct": 12.16
     },
     "breadth": {
       "score": 0.0,
@@ -33,7 +33,7 @@
   },
   "data_quality": {
     "bet_source": "reconstructed",
-    "bet_days": 191,
+    "bet_days": 189,
     "components_ok": 14,
     "components_total": 14
   },
