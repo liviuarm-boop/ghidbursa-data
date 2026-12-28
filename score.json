@@ -1,39 +1,39 @@
 {
-  "score": 58.9,
-  "label_ro": "Neutru",
-  "label_en": "Neutral",
-  "updated": "2026-12-25T21:07:35Z",
-  "updated_ro": "25 Dec 2026",
+  "score": 61.1,
+  "label_ro": "Lacomie",
+  "label_en": "Greed",
+  "updated": "2026-12-28T18:22:04Z",
+  "updated_ro": "28 Dec 2026",
   "method": "3 indicators",
   "indicators": {
     "momentum": {
-      "score": 54.4,
+      "score": 57.7,
       "label": "Neutru",
       "weight": "40%",
       "description": "BET price vs 125-day SMA",
-      "price": 131.72,
-      "sma_125": 128.3,
-      "pct_vs_sma": 2.67
+      "price": 135.22,
+      "sma_125": 129.24,
+      "pct_vs_sma": 4.62
     },
     "volatility": {
-      "score": 80.9,
-      "label": "Lacomie extrema",
+      "score": 76.8,
+      "label": "Lacomie",
       "weight": "30%",
       "description": "Annualized 20-day volatility",
-      "annualized_vol_pct": 11.68
+      "annualized_vol_pct": 13.11
     },
     "breadth": {
-      "score": 42.9,
+      "score": 50.0,
       "label": "Neutru",
       "weight": "30%",
       "description": "% BET stocks above 50-day SMA",
-      "above_sma50": 6,
+      "above_sma50": 7,
       "total_stocks": 14
     }
   },
   "data_quality": {
     "bet_source": "reconstructed",
-    "bet_days": 192,
+    "bet_days": 188,
     "components_ok": 14,
     "components_total": 14
   },
