@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "stocks": {
     "TLV": {
       "ticker": "TLV",
       "pe": 9.2,
-      "div_yield": 3.12,
+      "div_yield": 3.04,
       "div_per_share": 1.1222,
-      "market_cap_bln": 46.0,
+      "market_cap_bln": 45.9,
       "eps": 4.02,
-      "ytd": 42.9,
-      "price": 36.94,
+      "ytd": 42.5,
+      "price": 36.84,
       "div_history": [
         {
           "ex_date": "2026-06-15",
@@ -45,17 +45,17 @@
       "last_div_amount": 1.1222,
       "last_div_ex_date": "2026-06-15",
       "last_div_yield": 3.35,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "SNP": {
       "ticker": "SNP",
-      "pe": 22.7,
-      "div_yield": 3.49,
+      "pe": 23.0,
+      "div_yield": 3.43,
       "div_per_share": 0.0578,
-      "market_cap_bln": 84.7,
+      "market_cap_bln": 85.9,
       "eps": 0.06,
-      "ytd": 41.9,
-      "price": 1.36,
+      "ytd": 43.9,
+      "price": 1.38,
       "div_history": [
         {
           "ex_date": "2026-05-14",
@@ -106,17 +106,17 @@
       "last_div_amount": 0.0578,
       "last_div_ex_date": "2026-05-14",
       "last_div_yield": 5.61,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "H2O": {
       "ticker": "H2O",
       "pe": null,
-      "div_yield": 3.63,
+      "div_yield": 3.55,
       "div_per_share": 2.2232,
-      "market_cap_bln": 93.1,
+      "market_cap_bln": 93.8,
       "eps": null,
-      "ytd": 76.6,
-      "price": 207.0,
+      "ytd": 77.8,
+      "price": 208.5,
       "div_history": [
         {
           "ex_date": "2026-09-08",
@@ -142,17 +142,17 @@
       "last_div_amount": 2.2232,
       "last_div_ex_date": "2026-09-08",
       "last_div_yield": 1.2,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "SNG": {
       "ticker": "SNG",
-      "pe": 26.2,
+      "pe": 26.3,
       "div_yield": null,
       "div_per_share": 0.1572,
-      "market_cap_bln": 82.9,
+      "market_cap_bln": 83.1,
       "eps": 0.82,
-      "ytd": 110.8,
-      "price": 21.5,
+      "ytd": 111.3,
+      "price": 21.55,
       "div_history": [
         {
           "ex_date": "2026-07-06",
@@ -178,17 +178,17 @@
       "last_div_amount": 0.1572,
       "last_div_ex_date": "2026-07-06",
       "last_div_yield": 1.0,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "TGN": {
       "ticker": "TGN",
-      "pe": 21.1,
-      "div_yield": 2.62,
+      "pe": 20.8,
+      "div_yield": 2.55,
       "div_per_share": 2.13,
-      "market_cap_bln": 15.7,
+      "market_cap_bln": 15.5,
       "eps": 3.96,
-      "ytd": 27.7,
-      "price": 83.5,
+      "ytd": 25.7,
+      "price": 82.2,
       "div_history": [
         {
           "ex_date": "2026-07-01",
@@ -219,7 +219,7 @@
       "last_div_amount": 2.13,
       "last_div_ex_date": "2026-07-01",
       "last_div_yield": 2.24,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "TEL": {
       "ticker": "TEL",
@@ -228,8 +228,8 @@
       "div_per_share": 0.48,
       "market_cap_bln": 7.3,
       "eps": 7.12,
-      "ytd": 31.1,
-      "price": 99.6,
+      "ytd": 30.9,
+      "price": 99.4,
       "div_history": [
         {
           "ex_date": "2026-07-09",
@@ -255,17 +255,17 @@
       "last_div_amount": 0.48,
       "last_div_ex_date": "2026-07-09",
       "last_div_yield": 0.44,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "BRD": {
       "ticker": "BRD",
-      "pe": 13.6,
-      "div_yield": 3.57,
+      "pe": 13.4,
+      "div_yield": 3.53,
       "div_per_share": 1.0752,
-      "market_cap_bln": 21.3,
+      "market_cap_bln": 20.9,
       "eps": 2.24,
-      "ytd": 19.2,
-      "price": 30.5,
+      "ytd": 17.3,
+      "price": 30.0,
       "div_history": [
         {
           "ex_date": "2026-05-18",
@@ -301,17 +301,17 @@
       "last_div_amount": 1.0752,
       "last_div_ex_date": "2026-05-18",
       "last_div_yield": 3.54,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "FP": {
       "ticker": "FP",
       "pe": 2.6,
-      "div_yield": 8.04,
+      "div_yield": 8.07,
       "div_per_share": 0.046,
       "market_cap_bln": 1.7,
       "eps": 0.22,
-      "ytd": 14.1,
-      "price": 0.57,
+      "ytd": 13.1,
+      "price": 0.56,
       "div_history": [
         {
           "ex_date": "2026-10-15",
@@ -357,17 +357,17 @@
       "last_div_amount": 0.046,
       "last_div_ex_date": "2026-10-15",
       "last_div_yield": 7.9,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "DIGI": {
       "ticker": "DIGI",
       "pe": null,
       "div_yield": null,
       "div_per_share": 0.5,
-      "market_cap_bln": 5.5,
+      "market_cap_bln": 5.4,
       "eps": -2.85,
-      "ytd": 51.8,
-      "price": 57.8,
+      "ytd": 48.9,
+      "price": 56.7,
       "div_history": [
         {
           "ex_date": "2026-07-07",
@@ -398,17 +398,17 @@
       "last_div_amount": 0.5,
       "last_div_ex_date": "2026-07-07",
       "last_div_yield": 0.83,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "ONE": {
       "ticker": "ONE",
-      "pe": 34.3,
-      "div_yield": 3.13,
+      "pe": 33.9,
+      "div_yield": 3.12,
       "div_per_share": 1.89,
-      "market_cap_bln": 3.2,
+      "market_cap_bln": 3.1,
       "eps": 0.88,
-      "ytd": 6.5,
-      "price": 30.15,
+      "ytd": 5.4,
+      "price": 29.85,
       "div_history": [
         {
           "ex_date": "2026-11-25",
@@ -464,17 +464,17 @@
       "last_div_amount": 1.89,
       "last_div_ex_date": "2026-11-25",
       "last_div_yield": 5.88,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "EL": {
       "ticker": "EL",
-      "pe": 14.3,
+      "pe": 14.1,
       "div_yield": null,
       "div_per_share": 0.2945,
-      "market_cap_bln": 16.9,
+      "market_cap_bln": 16.6,
       "eps": 3.48,
-      "ytd": 84.1,
-      "price": 49.9,
+      "ytd": 80.4,
+      "price": 48.9,
       "div_history": [
         {
           "ex_date": "2026-06-02",
@@ -505,22 +505,22 @@
       "last_div_amount": 0.2945,
       "last_div_ex_date": "2026-06-02",
       "last_div_yield": 0.85,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "M": {
       "ticker": "M",
-      "pe": 932.0,
+      "pe": 920.0,
       "div_yield": 0.0,
       "div_per_share": null,
-      "market_cap_bln": 5.0,
+      "market_cap_bln": 4.9,
       "eps": 0.01,
-      "ytd": -14.8,
-      "price": 9.32,
+      "ytd": -15.9,
+      "price": 9.2,
       "div_history": [],
       "last_div_amount": null,
       "last_div_ex_date": null,
       "last_div_yield": null,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "SFG": {
       "ticker": "SFG",
@@ -581,17 +581,17 @@
       "last_div_amount": 0.932,
       "last_div_ex_date": "2026-11-12",
       "last_div_yield": 2.89,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "TTS": {
       "ticker": "TTS",
-      "pe": 11.7,
+      "pe": 11.9,
       "div_yield": null,
       "div_per_share": 0.075,
       "market_cap_bln": 1.4,
       "eps": 0.67,
-      "ytd": 44.6,
-      "price": 7.84,
+      "ytd": 46.5,
+      "price": 7.94,
       "div_history": [
         {
           "ex_date": "2026-05-22",
@@ -622,17 +622,17 @@
       "last_div_amount": 0.075,
       "last_div_ex_date": "2026-05-22",
       "last_div_yield": 1.31,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "COTE": {
       "ticker": "COTE",
-      "pe": 12.4,
-      "div_yield": 6.95,
+      "pe": 12.3,
+      "div_yield": 6.98,
       "div_per_share": 5.3619,
       "market_cap_bln": 0.7,
       "eps": 6.21,
-      "ytd": 5.4,
-      "price": 76.8,
+      "ytd": 5.1,
+      "price": 76.6,
       "div_history": [
         {
           "ex_date": "2026-05-27",
@@ -663,17 +663,17 @@
       "last_div_amount": 5.3619,
       "last_div_ex_date": "2026-05-27",
       "last_div_yield": 6.89,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "AQ": {
       "ticker": "AQ",
-      "pe": 31.7,
+      "pe": 31.4,
       "div_yield": null,
       "div_per_share": 0.0145,
       "market_cap_bln": 2.1,
       "eps": 0.05,
-      "ytd": 24.6,
-      "price": 1.58,
+      "ytd": 23.4,
+      "price": 1.57,
       "div_history": [
         {
           "ex_date": "2026-10-12",
@@ -709,17 +709,17 @@
       "last_div_amount": 0.0145,
       "last_div_ex_date": "2026-10-12",
       "last_div_yield": 0.91,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "WINE": {
       "ticker": "WINE",
-      "pe": 18.5,
+      "pe": 18.4,
       "div_yield": 0.0,
       "div_per_share": 0.65,
       "market_cap_bln": 0.9,
       "eps": 1.14,
-      "ytd": 8.9,
-      "price": 21.1,
+      "ytd": 8.4,
+      "price": 21.0,
       "div_history": [
         {
           "ex_date": "2025-09-01",
@@ -745,7 +745,7 @@
       "last_div_amount": 0.65,
       "last_div_ex_date": "2025-09-01",
       "last_div_yield": 3.22,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "TRP": {
       "ticker": "TRP",
@@ -754,7 +754,7 @@
       "div_per_share": 0.0017,
       "market_cap_bln": 1.0,
       "eps": -0.0,
-      "ytd": -25.5,
+      "ytd": -24.8,
       "price": 0.33,
       "div_history": [
         {
@@ -771,17 +771,17 @@
       "last_div_amount": 0.0017,
       "last_div_ex_date": "2026-05-15",
       "last_div_yield": 0.38,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "BVB": {
       "ticker": "BVB",
-      "pe": 35.2,
+      "pe": 34.9,
       "div_yield": 0.0,
       "div_per_share": 1.2583,
       "market_cap_bln": 0.8,
       "eps": 2.4,
-      "ytd": 129.8,
-      "price": 84.4,
+      "ytd": 128.2,
+      "price": 83.8,
       "div_history": [
         {
           "ex_date": "2024-08-19",
@@ -802,7 +802,7 @@
       "last_div_amount": 1.2583,
       "last_div_ex_date": "2024-08-19",
       "last_div_yield": 2.47,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "ALR": {
       "ticker": "ALR",
@@ -811,13 +811,13 @@
       "div_per_share": 0.4576,
       "market_cap_bln": 1.0,
       "eps": -0.06,
-      "ytd": -4.3,
-      "price": 1.44,
+      "ytd": -5.3,
+      "price": 1.42,
       "div_history": [],
       "last_div_amount": null,
       "last_div_ex_date": null,
       "last_div_yield": null,
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     }
   }
 }
